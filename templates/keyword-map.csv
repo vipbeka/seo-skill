@@ -1,0 +1,3 @@
+query,language,intent,page,type,priority,notes
+"جهاز ليزر منزلي",ar,commercial,/ar/products/x,product,high,"buyer looking for home device"
+"laser hair removal device egypt",en,commercial,/products/x,product,high,"supply intent"
