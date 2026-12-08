@@ -1,0 +1,36 @@
+{
+  "site": "z-intra.com",
+  "brand": "ZINTRA",
+  "business": "Egypt-based supplier of dermatology and physiotherapy devices (308nm phototherapy, laser platforms). Buyers: clinics, dermatologists, distributors.",
+  "hosting": "Firebase Hosting",
+  "locales": {"en": "/", "ar": "/ar"},
+  "language_model": "Every page exists as an English/Arabic pair. English is the x-default.",
+  "sitemap": "https://z-intra.com/sitemap.xml",
+  "known_good_do_not_relitigate": [
+    "index/follow on public pages",
+    "self-referencing canonicals",
+    "reciprocal hreflang with x-default on the product pairs",
+    "sitemap.xml lists the pairs with xhtml alternates",
+    "robots.txt allows crawling and declares the sitemap"
+  ],
+  "known_open": [
+    "Product pages carry Organization, WebSite, ItemPage and BreadcrumbList but no Product schema",
+    "Organization has no sameAs",
+    "Product share images are 900x900; the homepage share image is 308 KB",
+    "Some images on the homepage journey section have no alt text",
+    "Arabic meta descriptions run past the width Google shows"
+  ],
+  "priority_order": [
+    "Product schema on the 10 product pages, without inventing prices",
+    "sameAs on Organization once real profiles exist",
+    "1200x630 share images per product",
+    "Arabic titles and descriptions written for Arabic queries, not translated",
+    "internal links from the laser-platforms comparison page into each product"
+  ],
+  "do_not": [
+    "rewrite working canonical or hreflang tags",
+    "add prices, certificates or certifications the business has not confirmed",
+    "add FAQ schema and promise FAQ rich results",
+    "change URLs or redirects without a stated plan"
+  ]
+}
